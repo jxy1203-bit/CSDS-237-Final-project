@@ -1,1 +1,14 @@
+What part of the project did you personally contribute?
+I contributed to writing analyzer.py (the data visualization script that will produce a Plotly plot based on the input), import_manager.py (a helper method that will import user data from a downloaded JSON file of Spotify history), and app.py (the Streamlit interface).
 
+
+What technical challenge did you encounter?
+A technical challenge I encountered was the small size of the displayed graphs. I did not consider enough that some users may have thousands of play history, and are of different songs and different artists. And so the resulting bar graph was very squished together and was very hard to read.
+
+
+How did you address that challenge?
+To address this challenge, I changed the analyzer functions to take in 2 additional parameters that will change the produced plots to instead only show the top x tracks/artists (top in terms of more occurrences). And modified the app.py accordingly so there is a way to change that top x inside of the app, and will update the plots according to user's choice (whether they want the graphs to display everything, or just the top few).
+
+
+What did you learn from completing the project?
+From this project, I was able to greatly improve my understanding of Streamlit. I have never done front-end development with Python before, so this was my first time implementing it in a sizable project. And I would say, being able to implement app.py really helped me grasp some of the concepts better than just lectures.
