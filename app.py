@@ -2,6 +2,7 @@ import streamlit as st
 from analyzer import analyzer
 import sqlite3
 
+from import_manager import import_json, import_api
 
 
 st.title("Music Analyzer")
@@ -19,6 +20,10 @@ def importer(method):
     if method == "Upload a file":
         jsons = st.file_uploader(label="Upload your music history", type=".json", accept_multiple_files=True)
     #elif method == "Import from Spotify":
+
+    if st.button("Confirm"):
+        print("test")
+        import_json(jsons)
 
 
 if import_button:
