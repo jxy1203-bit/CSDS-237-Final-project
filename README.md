@@ -5,7 +5,8 @@
 pip install -r requirements.txt
 ```
 2. Add your Spotify client ID & secret from [here](https://developer.spotify.com/dashboard) to the .env.example file, and rename it to .env
-3. Run the app:
+      (Bren Nakata's credentials will be included in the comment of the assignment in case premium credentials are needed)
+4. Run the app:
 ```bash
 streamlit run app.py
 ```
