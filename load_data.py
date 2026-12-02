@@ -1,12 +1,8 @@
-import json
 from datetime import datetime
 from datetime import timedelta
 import os
-from dotenv import load_dotenv
 import pandas as pd
 import sqlite3
-
-load_dotenv()
 
 def main():
     with sqlite3.connect("data.db") as conn:
