@@ -65,7 +65,7 @@ get_recommend = st.button("Get recommendation!", icon="👍")
 def print_recommendation():
     recommendation = recommendations.get_recommendations()
     st.write(recommendation["name"])
-    st.write(f"By: {recommendation["artists"]}")
+    st.write(f"By: {", ".join(recommendation["artists"])}")
     embed_url = recommendation["url"].replace("open.spotify.com/", "open.spotify.com/embed/")
     st.iframe(embed_url)
 
