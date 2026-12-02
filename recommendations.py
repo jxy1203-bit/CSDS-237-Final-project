@@ -36,7 +36,7 @@ def recommend(top_artists_list: list):
 
     artists = random.sample(top_artists_list, k=len(top_artists_list))
     for artist in artists:
-        for offset in (random.randint(40, 100), random.randint(0, 40), 0):
+        for offset in (random.randint(10, 50), 0):
             response = requests.get(
                 SEARCH_URL,
                 headers={"Authorization": f"Bearer {token}"},
@@ -76,7 +76,6 @@ def get_recommendations():
             else:
                 raise
     top_artists = data.master_metadata_album_artist_name.value_counts().head(50).keys()
-    print(top_artists.to_list())
     return recommend(top_artists.to_list())
 
 

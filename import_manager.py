@@ -1,10 +1,10 @@
 import pandas as pd
 import sqlite3
 
-class NoDataAvailableError:
+class NoDataAvailableError(BaseException):
     pass
 
-class IllFormatError:
+class IllFormatError(BaseException):
     pass
 
 

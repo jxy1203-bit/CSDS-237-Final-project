@@ -1,6 +1,7 @@
 import streamlit as st
 from analyzer import analyzer
 import sqlite3
+from recommendations import get_recommendations
 
 from import_manager import import_json, import_api
 
@@ -75,3 +76,19 @@ def clear_data_confirmation():
 
 if clear_data:
     clear_data_confirmation()
+
+
+get_recommendation = st.button("Recommend a Song")
+if get_recommendation:
+    song = get_recommendations()
+
+    if song is None:
+        st.warning("Couldn't find a song for those artists. Try different ones.")
+    else:
+        st.subheader(song["name"])
+        st.write(f"by **{', '.join(song['artists'])}**")
+
+        if song.get("preview_url"):
+            st.audio(song["preview_url"])
+
+        st.link_button("Open in Spotify", song["url"])
