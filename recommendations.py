@@ -66,6 +66,7 @@ def recommend(top_artists_list: list):
     return None
 
 def get_recommendations():
+    """Return song recommendations based on the data stored in data.db"""
     with sqlite3.connect("data.db") as conn:
         try:
             data = pd.read_sql("SELECT * FROM history", conn, parse_dates=["endTime"])

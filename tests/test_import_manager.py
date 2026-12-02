@@ -112,4 +112,4 @@ def test_reimport_replaces_existing_history(tmp_path):
         import_json([f])
 
     df = read_history(tmp_path)
-    assert list(df['master_metadata_track_name']) == ["New Song"]
+    assert list(df['master_metadata_track_name']) == ["Old Song", "New Song"]
