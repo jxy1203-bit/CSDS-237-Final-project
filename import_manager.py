@@ -1,10 +1,11 @@
 import pandas as pd
 import sqlite3
+import spotipy
 
-class NoDataAvailableError(BaseException):
+class NoDataAvailableError:
     pass
 
-class IllFormatError(BaseException):
+class IllFormatError:
     pass
 
 
@@ -37,12 +38,6 @@ def import_json(jsons):
     all_music_df.to_sql(
             name="history",
             con=con,
-            if_exists="replace",
+            if_exists="append",
             index=False
         )
-
-
-        
-
-def import_api():
-    return
