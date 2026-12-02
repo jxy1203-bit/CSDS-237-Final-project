@@ -9,7 +9,7 @@ class analyzer:
             """, con)
 
     def bar_by_artist(self):
-        return px.bar(self.data, x="master_metadata_album_artist_name", labels={"x" : "Artist"})
+        return px.bar(self.data, x="master_metadata_album_artist_name", labels={"master_metadata_album_artist_name" : "Artist"})
 
     def bar_by_track(self):
-        return px.bar(self.data, x="master_metadata_track_name", labels = {"x" : "Track Name"})
+        return px.bar(self.data, x="master_metadata_track_name", labels = {"master_metadata_track_name" : "Track Name"})
