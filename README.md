@@ -14,11 +14,10 @@ streamlit run app.py
 Bren:
 - Recommendation system
 - Exception handling
-- Read user data from json file
 - Documentation
+- Unit tests
 
 Jiye:
 - User data visualization
-- Fetch user data from API
+- Read user data from json file
 - Streamlit interface
-- Unit tests
