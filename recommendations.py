@@ -61,7 +61,6 @@ def recommend(top_artists_list: list):
                     "name": track["name"],
                     "artists": [a["name"] for a in track["artists"]],
                     "url": track["external_urls"]["spotify"],
-                    "preview_url": track.get("preview_url"),
                 }
 
     return None
